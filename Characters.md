@@ -7,14 +7,14 @@ New characters
 * Dexterity
     * Attack frequency
 
-*Agility
+* Agility
 * Finesse
 
 * Intelligence
-*Willpower
+* Willpower
 
-*Endurance
-*Determination
+* Endurance
+* Determination
 
 # Skills
 ## Melee
