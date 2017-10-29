@@ -1,1 +1,1 @@
-Welcome to the Adventure-Club wiki!
+Welcome to the Adventure Club wiki! This is a small game project I am working on as practice for html5 canvas and other JavaScript stuff. Hopefully it will be fun.  If you'd like to contribute, I welcome any advice and feedback.
