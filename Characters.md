@@ -1,5 +1,13 @@
 New characters
 
-# Skilla
+# Skills
 ## Melee
-Swordsmanship
+* Short sword
+* Long sword
+* Great sword
+* Hammer
+* Great hammer
+* Axe
+* Great axe
+
+
