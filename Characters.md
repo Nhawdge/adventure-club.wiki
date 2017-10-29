@@ -3,8 +3,10 @@ New characters
 # Attributes
 
 * Strength
-** Raw Damage output
+    * Raw Damage output
+    
 * Dexterity
+    * Attack frequency
 
 Agility
 Finesse
