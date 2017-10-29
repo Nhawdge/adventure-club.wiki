@@ -26,4 +26,26 @@ New characters
 * Axe
 * Great axe
 
+## Ranged
+Short bow
+Long bow
+Archery
+Marksman
+Cross bow
+
+## Magic
+Earth
+Fire
+Wind
+Water
+Light
+Dark
+Holy
+Unholy
+Spell casting
+Meditation
+Focus
+Channeling
+
+
 
