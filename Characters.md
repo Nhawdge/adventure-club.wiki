@@ -3,19 +3,18 @@ New characters
 # Attributes
 
 * Strength
-    * Raw Damage output
-    
+    * Raw Damage output    
 * Dexterity
     * Attack frequency
 
-Agility
-Finesse
+*Agility
+* Finesse
 
-Intelligence
-Willpower
+* Intelligence
+*Willpower
 
-Endurance
-Determination
+*Endurance
+*Determination
 
 # Skills
 ## Melee
